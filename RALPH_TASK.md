@@ -25,7 +25,7 @@ Build a greenfield REST API that powers a mobile finance app: users authenticate
 3. [x] `POST /api/v1/auth/register` and `POST /api/v1/auth/login` work; `GET /api/v1/auth/me` returns current user with valid Bearer token
 4. [x] Full CRUD for `/api/v1/labels` with per-user uniqueness and 404/403 for other users’ resources
 5. [x] Full CRUD for `/api/v1/expenses` with minor-unit amounts + currency; list filters by `from`/`to` and `label_id` + pagination
-6. [ ] `GET /api/v1/reports/by-label` returns correct sums and percentages for the authenticated user over the given window
+6. [x] `GET /api/v1/reports/by-label` returns correct sums and percentages for the authenticated user over the given window
 7. [ ] `GET` health (or `/healthz`) responds; app validates input and returns consistent error shapes
 8. [ ] `pytest -q` passes with coverage of auth + at least one expense/report path
 

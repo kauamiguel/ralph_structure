@@ -5,7 +5,7 @@
 ## Summary
 
 - Iterations completed: 0
-- Current status: Criteria 1–5 done — includes `/api/v1/expenses` CRUD (minor units, ISO currency), list filters `from`/`to`/`label_id`, pagination (`skip`/`limit`), 403/404/400 invalid label
+- Current status: Criteria 1–6 done — includes `GET /api/v1/reports/by-label` (sums + `percent_of_period` per currency; unlabeled rows; date window matches expense list semantics; 400 if `from` > `to`)
 
 ## How This Works
 
@@ -85,3 +85,8 @@ This is how Ralph maintains continuity across iterations.
 
 ### 2026-04-18 08:27:56
 **Session 6 started** (model: Auto)
+
+### 2026-04-18 (iteration 6)
+- Added `ReportByLabelRow` schema and `app/api/v1/reports.py`: `GET /api/v1/reports/by-label?from=&to=` aggregates `amount_minor` by `(label_id, currency)` with the same UTC inclusive day window as expense lists; `percent_of_period` is share of that currency’s total in the window (handles multiple currencies correctly).
+- Wired reports router in `app/main.py`; `tests/test_reports.py` covers percentages and invalid range.
+- **Next:** Criterion 7 — health + consistent validation / error shapes across the API.

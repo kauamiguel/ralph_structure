@@ -76,3 +76,12 @@ class ExpenseResponse(BaseModel):
     created_at: datetime
 
     model_config = ConfigDict(from_attributes=True)
+
+
+class ReportByLabelRow(BaseModel):
+    label_id: Optional[int] = None
+    label_name: Optional[str] = None
+    color: Optional[str] = None
+    currency: str
+    total_minor: int
+    percent_of_period: float
