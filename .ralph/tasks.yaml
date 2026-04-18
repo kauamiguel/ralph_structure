@@ -3,8 +3,8 @@
 # DO NOT EDIT - regenerated on task file change
 
 source_file: RALPH_TASK.md
-source_mtime: 1776511201
-generated_at: 2026-04-18T11:20:22Z
+source_mtime: 1776511300
+generated_at: 2026-04-18T11:21:59Z
 
 tasks:
   - id: "line_23"
@@ -16,7 +16,7 @@ tasks:
     raw_marker: 1.
   - id: "line_24"
     line_number: 24
-    status: pending
+    status: completed
     parallel_group: 999999
     description: Alembic migrations apply cleanly to PostgreSQL; models include User, Label, Expense with ownership and indexes (`user_id` + `occurred_at`, unique email, unique label name per user)
     indent_level: 0
