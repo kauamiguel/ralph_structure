@@ -27,3 +27,9 @@ This is how Ralph maintains continuity across iterations.
 - Alembic async `env.py` + baseline revision `0001_initial` (no tables yet — criterion 2 will add models).
 - `tests/test_health.py`; `pytest -q` passes.
 - **Next:** Criterion 2 — User/Label/Expense models, indexes, migrations applying to PostgreSQL.
+
+### 2026-04-18 08:20:22
+**Session 1 ended** - Agent signaled complete but criteria remain
+
+### 2026-04-18 08:20:24
+**Session 2 started** (model: Auto)

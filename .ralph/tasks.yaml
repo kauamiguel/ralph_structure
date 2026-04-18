@@ -1,0 +1,65 @@
+# Ralph Task Cache
+# Auto-generated from RALPH_TASK.md
+# DO NOT EDIT - regenerated on task file change
+
+source_file: RALPH_TASK.md
+source_mtime: 1776511201
+generated_at: 2026-04-18T11:20:22Z
+
+tasks:
+  - id: "line_23"
+    line_number: 23
+    status: completed
+    parallel_group: 999999
+    description: Project boots with documented env vars (`DATABASE_URL`, `JWT_SECRET`, etc.) and `README` explains setup, migrate, and run
+    indent_level: 0
+    raw_marker: 1.
+  - id: "line_24"
+    line_number: 24
+    status: pending
+    parallel_group: 999999
+    description: Alembic migrations apply cleanly to PostgreSQL; models include User, Label, Expense with ownership and indexes (`user_id` + `occurred_at`, unique email, unique label name per user)
+    indent_level: 0
+    raw_marker: 2.
+  - id: "line_25"
+    line_number: 25
+    status: pending
+    parallel_group: 999999
+    description: `POST /api/v1/auth/register` and `POST /api/v1/auth/login` work; `GET /api/v1/auth/me` returns current user with valid Bearer token
+    indent_level: 0
+    raw_marker: 3.
+  - id: "line_26"
+    line_number: 26
+    status: pending
+    parallel_group: 999999
+    description: Full CRUD for `/api/v1/labels` with per-user uniqueness and 404/403 for other users’ resources
+    indent_level: 0
+    raw_marker: 4.
+  - id: "line_27"
+    line_number: 27
+    status: pending
+    parallel_group: 999999
+    description: Full CRUD for `/api/v1/expenses` with minor-unit amounts + currency; list filters by `from`/`to` and `label_id` + pagination
+    indent_level: 0
+    raw_marker: 5.
+  - id: "line_28"
+    line_number: 28
+    status: pending
+    parallel_group: 999999
+    description: `GET /api/v1/reports/by-label` returns correct sums and percentages for the authenticated user over the given window
+    indent_level: 0
+    raw_marker: 6.
+  - id: "line_29"
+    line_number: 29
+    status: pending
+    parallel_group: 999999
+    description: `GET` health (or `/healthz`) responds; app validates input and returns consistent error shapes
+    indent_level: 0
+    raw_marker: 7.
+  - id: "line_30"
+    line_number: 30
+    status: pending
+    parallel_group: 999999
+    description: `pytest -q` passes with coverage of auth + at least one expense/report path
+    indent_level: 0
+    raw_marker: 8.
