@@ -5,7 +5,7 @@
 ## Summary
 
 - Iterations completed: 0
-- Current status: Criteria 1–4 done — auth, models/migrations, labels CRUD (`/api/v1/labels`) with per-user uniqueness (409), 404 missing id, 403 other user’s label
+- Current status: Criteria 1–5 done — includes `/api/v1/expenses` CRUD (minor units, ISO currency), list filters `from`/`to`/`label_id`, pagination (`skip`/`limit`), 403/404/400 invalid label
 
 ## How This Works
 
@@ -72,3 +72,10 @@ This is how Ralph maintains continuity across iterations.
 
 ### 2026-04-18 08:26:27
 **Session 5 started** (model: Auto)
+
+### 2026-04-18 (iteration 5)
+- Added `ExpenseCreate` / `ExpenseUpdate` / `ExpenseResponse` in `app/schemas.py` (positive `amount_minor`, ISO-4217 uppercase `currency`, optional `label_id`).
+- Added `app/api/v1/expenses.py`: `POST/GET/PATCH/DELETE /api/v1/expenses`; list supports query `from`, `to` (inclusive calendar days, UTC boundaries), `label_id`, `skip`, `limit` (default 50, max 100); orders by `occurred_at` desc; `await db.delete` for async session.
+- Create/update validate `label_id` belongs to current user (else 400); other user’s expense → 403; missing → 404.
+- Wired expenses router in `app/main.py`; `tests/test_expenses.py` covers CRUD, filters, pagination, cross-user, foreign label.
+- **Next:** Criterion 6 — `GET /api/v1/reports/by-label` sums and percentages.
