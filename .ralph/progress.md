@@ -66,3 +66,9 @@ This is how Ralph maintains continuity across iterations.
 - Wired labels router in `app/main.py`; `await db.delete(label)` for SQLAlchemy async session.
 - `tests/test_labels.py`: CRUD flow, duplicate name, 403 cross-user, 404 missing.
 - **Next:** Criterion 5 — full CRUD `/api/v1/expenses` with filters + pagination.
+
+### 2026-04-18 08:26:25
+**Session 4 ended** - Agent finished naturally (4 criteria remaining)
+
+### 2026-04-18 08:26:27
+**Session 5 started** (model: Auto)

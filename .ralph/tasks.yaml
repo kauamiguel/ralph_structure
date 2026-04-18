@@ -3,8 +3,8 @@
 # DO NOT EDIT - regenerated on task file change
 
 source_file: RALPH_TASK.md
-source_mtime: 1776511439
-generated_at: 2026-04-18T11:24:12Z
+source_mtime: 1776511565
+generated_at: 2026-04-18T11:26:25Z
 
 tasks:
   - id: "line_23"
@@ -30,7 +30,7 @@ tasks:
     raw_marker: 3.
   - id: "line_26"
     line_number: 26
-    status: pending
+    status: completed
     parallel_group: 999999
     description: Full CRUD for `/api/v1/labels` with per-user uniqueness and 404/403 for other users’ resources
     indent_level: 0
