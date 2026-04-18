@@ -5,7 +5,7 @@
 ## Summary
 
 - Iterations completed: 0
-- Current status: Criteria 1–6 done — includes `GET /api/v1/reports/by-label` (sums + `percent_of_period` per currency; unlabeled rows; date window matches expense list semantics; 400 if `from` > `to`)
+- Current status: **All success criteria complete** — `/healthz`; centralized JSON errors (`error.code`, `error.message`, optional `details` for validation); `pytest -q` passes (auth, expenses, reports, errors).
 
 ## How This Works
 
@@ -96,3 +96,9 @@ This is how Ralph maintains continuity across iterations.
 
 ### 2026-04-18 08:29:54
 **Session 7 started** (model: Auto)
+
+### 2026-04-18 (iteration 7)
+- Added `app/errors.py`: `RequestValidationError` → 422 with `error.code` `validation_error` + Pydantic `details`; `HTTPException` → same envelope with machine `code` derived from status (e.g. `conflict`, `unauthorized`).
+- Wired `register_exception_handlers(app)` in `app/main.py` (existing `GET /healthz` unchanged).
+- `tests/test_errors.py` + updated `tests/test_auth.py` for new body shape; `pytest -q` — 23 tests.
+- **Next:** None — task complete per `RALPH_TASK.md`.

@@ -31,7 +31,9 @@ def test_register_duplicate_email(client: TestClient) -> None:
     assert client.post("/api/v1/auth/register", json=payload).status_code == 201
     r = client.post("/api/v1/auth/register", json=payload)
     assert r.status_code == 409
-    assert r.json()["detail"] == "Email already registered"
+    err = r.json()["error"]
+    assert err["code"] == "conflict"
+    assert err["message"] == "Email already registered"
 
 
 def test_login_invalid_credentials(client: TestClient) -> None:
