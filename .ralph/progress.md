@@ -90,3 +90,9 @@ This is how Ralph maintains continuity across iterations.
 - Added `ReportByLabelRow` schema and `app/api/v1/reports.py`: `GET /api/v1/reports/by-label?from=&to=` aggregates `amount_minor` by `(label_id, currency)` with the same UTC inclusive day window as expense lists; `percent_of_period` is share of that currency’s total in the window (handles multiple currencies correctly).
 - Wired reports router in `app/main.py`; `tests/test_reports.py` covers percentages and invalid range.
 - **Next:** Criterion 7 — health + consistent validation / error shapes across the API.
+
+### 2026-04-18 08:29:52
+**Session 6 ended** - Agent signaled complete but criteria remain
+
+### 2026-04-18 08:29:54
+**Session 7 started** (model: Auto)
