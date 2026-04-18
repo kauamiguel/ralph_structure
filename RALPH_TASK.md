@@ -20,7 +20,7 @@ Build a greenfield REST API that powers a mobile finance app: users authenticate
 
 ## Success Criteria
 
-1. [ ] Project boots with documented env vars (`DATABASE_URL`, `JWT_SECRET`, etc.) and `README` explains setup, migrate, and run
+1. [x] Project boots with documented env vars (`DATABASE_URL`, `JWT_SECRET`, etc.) and `README` explains setup, migrate, and run
 2. [ ] Alembic migrations apply cleanly to PostgreSQL; models include User, Label, Expense with ownership and indexes (`user_id` + `occurred_at`, unique email, unique label name per user)
 3. [ ] `POST /api/v1/auth/register` and `POST /api/v1/auth/login` work; `GET /api/v1/auth/me` returns current user with valid Bearer token
 4. [ ] Full CRUD for `/api/v1/labels` with per-user uniqueness and 404/403 for other users’ resources
