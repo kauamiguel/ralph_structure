@@ -3,8 +3,8 @@
 # DO NOT EDIT - regenerated on task file change
 
 source_file: RALPH_TASK.md
-source_mtime: 1776511565
-generated_at: 2026-04-18T11:26:25Z
+source_mtime: 1776511659
+generated_at: 2026-04-18T11:27:53Z
 
 tasks:
   - id: "line_23"
@@ -37,7 +37,7 @@ tasks:
     raw_marker: 4.
   - id: "line_27"
     line_number: 27
-    status: pending
+    status: completed
     parallel_group: 999999
     description: Full CRUD for `/api/v1/expenses` with minor-unit amounts + currency; list filters by `from`/`to` and `label_id` + pagination
     indent_level: 0
