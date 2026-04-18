@@ -23,5 +23,8 @@
 
 ## Learned Signs
 
-(Signs added from observed failures will appear below)
+### Sign: AsyncSession.delete is awaitable
+- **Trigger**: Deleting ORM instances with SQLAlchemy 2 `AsyncSession`
+- **Instruction**: Use `await session.delete(instance)` then `await session.commit()` — not a synchronous `session.delete` call
+- **Added after**: Label delete appeared to succeed but row remained; pytest expected 404 after DELETE
 

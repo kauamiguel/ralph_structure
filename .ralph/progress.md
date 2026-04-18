@@ -5,7 +5,7 @@
 ## Summary
 
 - Iterations completed: 0
-- Current status: Criteria 1–3 done — JWT auth (`/api/v1/auth/register`, `/login`, `/me`), async sessions, bcrypt + jose; tests use SQLite override
+- Current status: Criteria 1–4 done — auth, models/migrations, labels CRUD (`/api/v1/labels`) with per-user uniqueness (409), 404 missing id, 403 other user’s label
 
 ## How This Works
 
@@ -59,3 +59,10 @@ This is how Ralph maintains continuity across iterations.
 
 ### 2026-04-18 08:24:14
 **Session 4 started** (model: Auto)
+
+### 2026-04-18 (iteration 4)
+- Added `LabelCreate` / `LabelUpdate` / `LabelResponse` in `app/schemas.py`.
+- Added `app/api/v1/labels.py`: `POST/GET/PATCH/DELETE /api/v1/labels` (list + by id), scoped to `get_current_user`; duplicate name → 409; missing label → 404; other user’s label → 403.
+- Wired labels router in `app/main.py`; `await db.delete(label)` for SQLAlchemy async session.
+- `tests/test_labels.py`: CRUD flow, duplicate name, 403 cross-user, 404 missing.
+- **Next:** Criterion 5 — full CRUD `/api/v1/expenses` with filters + pagination.
