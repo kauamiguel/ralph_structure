@@ -53,3 +53,9 @@ This is how Ralph maintains continuity across iterations.
 - Wired `app.include_router(..., prefix="/api/v1")`; emails normalized to lowercase on register/login.
 - `tests/conftest.py` + `tests/test_auth.py` (SQLite in-memory + dependency override); `email-validator` + `aiosqlite` deps.
 - **Next:** Criterion 4 — full CRUD `/api/v1/labels` with per-user uniqueness and 404/403 for other users’ resources.
+
+### 2026-04-18 08:24:12
+**Session 3 ended** - Agent signaled complete but criteria remain
+
+### 2026-04-18 08:24:14
+**Session 4 started** (model: Auto)
