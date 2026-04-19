@@ -3,8 +3,8 @@
 # DO NOT EDIT - regenerated on task file change
 
 source_file: RALPH_TASK.md
-source_mtime: 1776511769
-generated_at: 2026-04-18T11:29:51Z
+source_mtime: 1776511920
+generated_at: 2026-04-18T11:32:16Z
 
 tasks:
   - id: "line_23"
@@ -51,14 +51,14 @@ tasks:
     raw_marker: 6.
   - id: "line_29"
     line_number: 29
-    status: pending
+    status: completed
     parallel_group: 999999
     description: `GET` health (or `/healthz`) responds; app validates input and returns consistent error shapes
     indent_level: 0
     raw_marker: 7.
   - id: "line_30"
     line_number: 30
-    status: pending
+    status: completed
     parallel_group: 999999
     description: `pytest -q` passes with coverage of auth + at least one expense/report path
     indent_level: 0

@@ -197,3 +197,33 @@ Ralph Session Started: Sat Apr 18 08:27:56 -03 2026
 ═══════════════════════════════════════════════════════════════
 Ralph Session Started: Sat Apr 18 08:29:54 -03 2026
 ═══════════════════════════════════════════════════════════════
+[08:29:59] 🟢 SESSION START: model=Auto
+[08:30:05] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/RALPH_TASK.md (55 lines, ~5.3KB)
+[08:30:05] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/.ralph/progress.md (99 lines, ~9.6KB)
+[08:30:05] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/.ralph/guardrails.md (31 lines, ~3.0KB)
+[08:30:06] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/.ralph/errors.log (5 lines, ~.4KB)
+[08:30:09] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/app/main.py (32 lines, ~3.1KB)
+[08:30:09] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/app/schemas.py (88 lines, ~8.5KB)
+[08:30:11] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/tests/test_health.py (11 lines, ~1.0KB)
+[08:30:12] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/tests/conftest.py (42 lines, ~4.1KB)
+[08:30:12] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/app/config.py (16 lines, ~1.5KB)
+[08:30:25] 🟢 TOKENS: 10273 / 80000 (12%) [read:37KB write:0KB assist:0KB shell:0KB]
+[08:30:25] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/tests/test_auth.py (57 lines, ~5.5KB)
+[08:30:25] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/pyproject.toml (39 lines, ~3.8KB)
+[08:30:35] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/app/api/deps.py (33 lines, ~3.2KB)
+[08:30:35] 🟢 READ /Users/kauamiguel/Downloads/ralph-loop/app/api/v1/auth.py (56 lines, ~5.4KB)
+[08:30:59] 🟢 SHELL cd /Users/kauamiguel/Downloads/ralph-loop && python -m pytest -q 2>&1 → exit 0
+[08:30:59] 🟢 TOKENS: 14921 / 80000 (18%) [read:55KB write:0KB assist:0KB shell:0KB]
+[08:31:27] 🟢 SHELL cd /Users/kauamiguel/Downloads/ralph-loop && python -m pytest -q 2>&1 → exit 0
+[08:31:31] 🟢 TOKENS: 14933 / 80000 (18%) [read:55KB write:0KB assist:0KB shell:0KB]
+[08:31:54] 🟢 SHELL cd /Users/kauamiguel/Downloads/ralph-loop && python -m pytest -q 2>&1 → exit 0
+[08:32:01] 🟢 TOKENS: 14975 / 80000 (18%) [read:55KB write:0KB assist:0KB shell:0KB]
+[08:32:06] 🟢 SHELL cd /Users/kauamiguel/Downloads/ralph-loop && git add app/errors.py app/main.py tests/test_auth.py tests/test_errors.py RALPH_TASK.md .ralph/progress.md && git status && git commit --trailer "Made-with: Cursor" -m "ralph: consistent JSON errors (validation + HTTP) and complete criteria 7–8
+
+- Add register_exception_handlers: 422 with error.details; HTTPException with error.code/message
+- Wire handlers in main; extend auth and new test_errors tests
+- Mark RALPH_TASK criteria 7–8 complete; update .ralph/progress.md" → exit 0
+[08:32:09] 🟢 SHELL cd /Users/kauamiguel/Downloads/ralph-loop && git remote -v && git push 2>&1 → exit 0
+[08:32:16] 🟢 ✅ Agent signaled COMPLETE
+[08:32:16] 🟢 SESSION END: 136297ms, ~15338 tokens used
+[08:32:16] 🟢 TOKENS: 15338 / 80000 (19%) [read:55KB write:0KB assist:1KB shell:0KB]
